@@ -6,7 +6,7 @@ Welcome to the flow-platform wiki!
 
 ## Platform Control Center Inside
 
-![](https://images-cdn.shimo.im/yJibxWFdJV0JAGFR/image.png)
+![](https://images-cdn.shimo.im/M8RsaOqngnMx2ivV/image.png)
 
 #### Instance Manager 
 
