@@ -1,8 +1,8 @@
 Welcome to the flow-platform wiki!
 
-# Overall Architecture (v0.2)
+# Overall Architecture (v0.3)
 
-![](https://images-cdn.shimo.im/9NOgSxjtnN8HM11C/flow_cc_v0.2.png)
+![](https://images-cdn.shimo.im/k4fD2Xgh1J8NI8o0/image.png)
 
 ## Domain and Class Diagram
 
