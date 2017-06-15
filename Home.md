@@ -8,6 +8,14 @@ Welcome to the flow-platform wiki!
 
 ![](https://images-cdn.shimo.im/yJibxWFdJV0JAGFR/image.png)
 
+#### Instance Manager 
+
+To control instance by cloud provider, the naming rule is {provider name}InstanceManager 
+
+#### Zone Service
+#### Agent Service
+#### Cmd Service
+
 ## Domain and Class Diagram
 
 ![](https://images-cdn.shimo.im/lJ2vpldYUJ0aVf4e/image.png)
