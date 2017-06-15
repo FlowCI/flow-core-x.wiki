@@ -4,9 +4,13 @@ Welcome to the flow-platform wiki!
 
 ![](https://images-cdn.shimo.im/k4fD2Xgh1J8NI8o0/image.png)
 
+## Platform Control Center Inside
+
+![](https://images-cdn.shimo.im/yJibxWFdJV0JAGFR/image.png)
+
 ## Domain and Class Diagram
 
-![](https://images-cdn.shimo.im/vMXpEhlGh7Q5NtVV/image.png)
+![](https://images-cdn.shimo.im/lJ2vpldYUJ0aVf4e/image.png)
 
 ![](https://images-cdn.shimo.im/nO0Gl7RBXbIC7DIs/image.png)
 
