@@ -6,7 +6,7 @@ Welcome to the flow-platform wiki!
 
 ## Platform Control Center Inside
 
-![](https://images-cdn.shimo.im/M8RsaOqngnMx2ivV/image.png)
+![](https://images-cdn.shimo.im/NwEaWataPo4BrUN4/image.png)
 
 #### Instance Manager 
 
@@ -22,6 +22,6 @@ To control instance by cloud provider, the naming rule is {provider name}Instanc
 
 ![](https://images-cdn.shimo.im/nO0Gl7RBXbIC7DIs/image.png)
 
-## Agent Inside
+## Agent Inside v0.2
 
-![](https://images-cdn.shimo.im/I3Hf1y1xd94etS4l/agent_v1.png)
+![](https://images-cdn.shimo.im/9FoYJloGLlsiKfLu/image.png)
