@@ -18,9 +18,9 @@ To control instance by cloud provider, the naming rule is {provider name}Instanc
 
 ## Domain and Class Diagram
 
-![](https://images-cdn.shimo.im/3wgYbkRv1K0APn6E/image.png)
+![](https://images-cdn.shimo.im/lJ2vpldYUJ0aVf4e/image.png)
 
-![](https://images-cdn.shimo.im/nO0Gl7RBXbIC7DIs/image.png)
+![](https://images-cdn.shimo.im/3wgYbkRv1K0APn6E/image.png)
 
 ## Agent Inside v0.2
 
