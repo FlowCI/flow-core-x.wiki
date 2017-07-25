@@ -1,6 +1,10 @@
 Welcome to the flow-platform wiki!
+# Development Rule
+branch naming: 
+- feature: feature/{component}/{feature name}
+- bug: fix/{component}/{bug name}
 
-# Control Center
+# Components
 
 ## Overall Architecture (v0.3)
 
