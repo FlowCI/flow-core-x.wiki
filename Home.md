@@ -1,18 +1,30 @@
 Welcome to the flow-platform wiki!
+
+
 # Development Rule
-branch naming: 
+
+**code style:**
+ 
+Using standard google java code style with 120 character max length of line. Please check `./settings/intellj-java-google-style.xml` for Intellj code style file, `./settings/google_checks.xml` for check style file. 
+ 
+**branch naming:**
 - feature: feature/{component}/{feature name}
 - bug: fix/{component}/{bug name}
 
+
+# Overall Architecture (v0.1)
+
+![](https://images-cdn.shimo.im/mOnUbmzpXAE9gyQA/image.png)
+
 # Components
 
-## Overall Architecture (v0.3)
+## flow api
 
-![](https://images-cdn.shimo.im/k4fD2Xgh1J8NI8o0/image.png)
+## flow control center
 
-## Inside
+![](https://images-cdn.shimo.im/EphOHPRYws4yP3fW/image.png)
 
-![](https://images-cdn.shimo.im/ilntjmAepKgIaLOM/image.png)
+![](https://images-cdn.shimo.im/FlhnWHxEKJoODTXU/image.png)
 
 #### Instance Manager 
 
