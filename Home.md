@@ -14,7 +14,7 @@ Using standard google java code style with 120 character max length of line. Ple
 
 # Overall Architecture (v0.1)
 
-![](https://images-cdn.shimo.im/mOnUbmzpXAE9gyQA/image.png)
+![](https://images-cdn.shimo.im/GoWZdCbi1OwuSdRR/image.png)
 
 # Components
 
